@@ -1,4 +1,8 @@
 __pycache__/
 *.pyc
 .venv/
-venv/
+venv//lectures/
+/exercises/
+/chapter-13-native-functions-and-modules.pdf
+/index.html
+/code/.gitignore
